@@ -1,0 +1,11 @@
+# 超过 GitHub 100MB 限制的两套固件不入库，作为 Release 附件分发
+app/assets/dl/U10SPro_BogeNet_MOD_full.bin
+app/assets/dl/U10SPro_Lite_NoSMS_full.bin
+
+# 运行产物不入库
+诊断报告.txt
+自检报告.txt
+service.log
+fw_out/
+__pycache__/
+*.pyc

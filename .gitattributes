@@ -1,0 +1,7 @@
+# 运行产物不入库（固件已改由 Release 附件分发，见 .gitignore 与 README）
+诊断报告.txt
+自检报告.txt
+service.log
+fw_out/
+__pycache__/
+*.pyc
